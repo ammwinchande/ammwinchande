@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="images/profile.jpeg" alt="Muhammad Mwinchande" style="border-radius: 50%; width: 200px; height: 200px; object-fit: cover; display: block; margin: 0 auto;">
-</p>
+# Hi there, I'm Muhammad Mwinchande! 👋
 
 ## 🚀 Senior Software Developer | Digital Banking Solutions Architect
 
